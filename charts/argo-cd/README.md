@@ -1,6 +1,6 @@
 # argo-cd
 
-![Version: 3.4.16-ak.0.0](https://img.shields.io/badge/Version-3.4.16--ak.0.0-informational?style=flat-square) ![AppVersion: 3.4.16](https://img.shields.io/badge/AppVersion-3.4.16-informational?style=flat-square)
+![Version: 3.4.19-ak.0.0](https://img.shields.io/badge/Version-3.4.19--ak.0.0-informational?style=flat-square) ![AppVersion: 3.4.19](https://img.shields.io/badge/AppVersion-3.4.19-informational?style=flat-square)
 
 A Helm chart for ArgoCD, a declarative, GitOps continuous delivery tool for Kubernetes.
 
