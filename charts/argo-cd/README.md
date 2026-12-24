@@ -1,6 +1,6 @@
 # argo-cd
 
-![Version: 3.4.19-ak.0.0](https://img.shields.io/badge/Version-3.4.19--ak.0.0-informational?style=flat-square) ![AppVersion: 3.4.19](https://img.shields.io/badge/AppVersion-3.4.19-informational?style=flat-square)
+![Version: 3.4.19-ak.0.1](https://img.shields.io/badge/Version-3.4.19--ak.0.1-informational?style=flat-square) ![AppVersion: 3.4.19](https://img.shields.io/badge/AppVersion-3.4.19-informational?style=flat-square)
 
 A Helm chart for ArgoCD, a declarative, GitOps continuous delivery tool for Kubernetes.
 
@@ -33,9 +33,9 @@ A Helm chart for ArgoCD, a declarative, GitOps continuous delivery tool for Kube
 | config.gpgKeys | string | `nil` | [GnuPG](https://argoproj.github.io/argo-cd/user-guide/gpg-verification/) keys to add to the key ring |
 | config.rbac | string | `nil` | RBAC config. Reference https://github.com/argoproj/argo-cd/blob/master/docs/operator-manual/rbac.md |
 | config.secret | string | `nil` | Contents of the argocd-secret with values managed in plaintext. Not to be used in production |
-| controller.args | object | `{"operationProcessors":"10","statusProcessors":"20"}` | Argo controller commandline flags |
-| controller.args.operationProcessors | string | `"10"` | Number of application operation processors |
-| controller.args.statusProcessors | string | `"20"` | Number of application status processors |
+| controller.args | object | `{"operationProcessors":"","statusProcessors":""}` | Argo controller commandline flags |
+| controller.args.operationProcessors | string | `""` | Number of application operation processors. Overrides `controller.operation.processors` in `config.params` (Argo CD default: 10) |
+| controller.args.statusProcessors | string | `""` | Number of application status processors. Overrides `controller.status.processors` in `config.params` (Argo CD default: 20) |
 | controller.deployment | bool | `false` | Deploys the application controller as a Deployment |
 | controller.extraArgs | string | `nil` | Additional command line arguments to pass to argocd-controller |
 | controller.image.pullPolicy | string | `nil` |  |

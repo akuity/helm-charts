@@ -95,10 +95,10 @@ controller:
 
   # -- Argo controller commandline flags
   args:
-    # -- Number of application status processors
-    statusProcessors: "20"
-    # -- Number of application operation processors
-    operationProcessors: "10"
+    # -- Number of application status processors. Overrides `controller.status.processors` in `config.params` (Argo CD default: 20)
+    statusProcessors: ""
+    # -- Number of application operation processors. Overrides `controller.operation.processors` in `config.params` (Argo CD default: 10)
+    operationProcessors: ""
 
   # -- Additional command line arguments to pass to argocd-controller
   extraArgs:
